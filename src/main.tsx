@@ -1,4 +1,3 @@
-import ReactDOM from 'react-dom';
 import { createRoot, type Root } from 'react-dom/client';
 import { App } from './App';
 
@@ -11,5 +10,6 @@ export function mount() {
 }
 
 export function unmount() {
-  ReactDOM.unmountComponentAtNode(container);
+  root?.unmount();
+  root = null;
 }
