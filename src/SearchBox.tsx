@@ -1,4 +1,5 @@
 import { useRef, useState } from 'react';
+import type { JSX } from 'react';
 
 type Props = { placeholder: string; onSearch: (q: string) => void };
 
