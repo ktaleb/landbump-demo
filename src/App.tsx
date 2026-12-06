@@ -1,3 +1,4 @@
+import type { JSX } from 'react';
 import { Badge } from './Badge';
 import { SearchBox } from './SearchBox';
 import { LegacyInput } from './LegacyInput';
